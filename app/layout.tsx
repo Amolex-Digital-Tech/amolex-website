@@ -1,6 +1,7 @@
 import { ScrollToTop } from "@/components/ScrollToTop";
 import type { Metadata, Viewport } from "next";
 import "@fontsource-variable/plus-jakarta-sans";
+import "@fontsource-variable/cinzel";
 import "@fontsource-variable/source-serif-4";
 import "@fontsource-variable/source-serif-4/opsz-italic.css";
 import "./globals.css";

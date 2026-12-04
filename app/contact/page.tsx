@@ -37,7 +37,7 @@ export default function Contact() {
               {ways.map((w) => (
                 <a key={w.label} href={w.href} {...(w.href.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {})} className="card card-flat row" style={{ padding: "18px 20px", gap: 16, textDecoration: "none", flexWrap: "nowrap" }}>
                   <Tile name={w.icon} />
-                  <div style={{ flex: 1 }}><p style={{ fontSize: 13 }}>{w.label}</p><p style={{ fontWeight: 800, color: "var(--ink)", fontSize: 18, overflowWrap: "anywhere" }}>{w.value}</p></div>
+                  <div style={{ flex: 1 }}><p style={{ fontSize: 13 }}>{w.label}</p><p style={{ fontWeight: 800, color: "var(--ink)", fontSize: 18, overflowWrap: "anywhere" }}>{w.value.includes("@") ? <>{w.value.split("@")[0]}@<wbr />{w.value.split("@")[1]}</> : w.value}</p></div>
                   <span style={{ color: "var(--green)", display: "flex" }}><Icon name="arrow" size={20} /></span>
                 </a>
               ))}

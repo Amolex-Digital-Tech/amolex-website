@@ -1,5 +1,6 @@
 :root {
   --font-sans: "Plus Jakarta Sans Variable";
+  --font-display: "Cinzel Variable";
   --font-serif: "Source Serif 4 Variable";
   --green: #0e4d36;
   --green-dark: #0a2e22;
@@ -271,3 +272,22 @@ details p { margin-top: 10px; font-size: 15px; }
 .socials-compact a { width: 36px; height: 36px; border-radius: 10px; }
 .contact-link { color: inherit; text-decoration: none; }
 .contact-link:hover { color: var(--green); text-decoration: underline; text-underline-offset: 3px; }
+
+/* Cinzel: headings, numbers, navigation, buttons, labels and card titles.
+   Long paragraphs and form fields stay in Plus Jakarta Sans so they are easy to read. */
+h1, h2, h3, h4, .h1, .h2, .h3, .home-h1, .statement, .stat-num, .big-num, .proof-num, .menu-name, .menu-num, .wordmark,
+.hdr-link, .hdr-menu-label, .btn, .pill, .tag, .chip, .footer-title, .menu-side-title, details summary,
+[style*="font-weight:800"], [style*="font-weight:700"] {
+  font-family: var(--font-display), var(--font-serif), Georgia, serif;
+  letter-spacing: 0.01em !important;
+}
+.btn, .chip, .hdr-link, .pill, .tag { font-weight: 700; }
+.h1, .home-h1 { line-height: 1.04; }
+/* Cinzel is wider than the old font, so the biggest headings are a touch smaller */
+.home-h1 { font-size: clamp(36px, 4.9vw, 66px); }
+.h1 { font-size: clamp(36px, 5vw, 62px); }
+.h2 { font-size: clamp(30px, 3.6vw, 46px); }
+.statement { font-size: clamp(34px, 5.2vw, 72px); }
+.menu-name { font-size: clamp(34px, 4.6vw, 60px); }
+/* Email addresses stay in the plain font so they read normally */
+a[href^="mailto:"], a[href^="mailto:"] * { font-family: var(--font-sans), system-ui, sans-serif !important; letter-spacing: normal !important; }

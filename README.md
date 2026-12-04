@@ -23,19 +23,26 @@ npm run build && npm start   # production
 
 ## Leads from the forms
 
-Every form posts to `/api/lead`. To receive leads in Telegram, set these environment
-variables (see `.env.example`):
+Every form posts to `/api/lead`. To receive leads in Telegram, add two secrets:
 
 - `TELEGRAM_BOT_TOKEN`: create a bot with @BotFather
 - `TELEGRAM_CHAT_ID`: the chat or group that should receive the leads
 
 Without them, leads are only written to the server log.
 
-## Deploy
+## Deploy to Cloudflare
 
-Push to GitHub and import the repo on [Vercel](https://vercel.com/new). Add the two
-environment variables in the Vercel project settings, then point the domain
-`amolexdigitaltech.com` at the Vercel project.
+The site runs on Cloudflare Workers through the OpenNext adapter.
+
+```bash
+npx wrangler login                          # once, opens the browser
+npm run deploy                              # build and publish
+npx wrangler secret put TELEGRAM_BOT_TOKEN  # once, paste the bot token
+npx wrangler secret put TELEGRAM_CHAT_ID    # once, paste the chat id
+```
+
+`npm run preview` runs the Cloudflare build on your computer first.
+For local testing of the Telegram secrets, copy `.dev.vars.example` to `.dev.vars`.
 
 ## To do before launch
 

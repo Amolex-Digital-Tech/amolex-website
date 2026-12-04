@@ -23,12 +23,20 @@ npm run build && npm start   # production
 
 ## Leads from the forms
 
-Every form posts to `/api/lead`. To receive leads in Telegram, add two secrets:
+Every form posts to `/api/lead`, which sends each lead by email (Resend), to Telegram, or both.
+
+**Email (Resend)**
+
+- `RESEND_API_KEY`: from resend.com → API Keys
+- `LEAD_EMAIL_TO` (optional): who receives leads, comma-separated. Default `contact@amolexdigitaltech.com`
+- `LEAD_EMAIL_FROM` (optional): the sender. Until the domain is verified in Resend it uses `onboarding@resend.dev`, which can only deliver to the email address of your Resend account. After verifying `amolexdigitaltech.com` in Resend, set it to e.g. `Amolex Website <website@amolexdigitaltech.com>`
+
+**Telegram**
 
 - `TELEGRAM_BOT_TOKEN`: create a bot with @BotFather
 - `TELEGRAM_CHAT_ID`: the chat or group that should receive the leads
 
-Without them, leads are only written to the server log.
+With none of these set, leads are only written to the server log.
 
 ## Deploy to Cloudflare
 
@@ -39,10 +47,12 @@ npx wrangler login                          # once, opens the browser
 npm run deploy                              # build and publish
 npx wrangler secret put TELEGRAM_BOT_TOKEN  # once, paste the bot token
 npx wrangler secret put TELEGRAM_CHAT_ID    # once, paste the chat id
+npx wrangler secret put RESEND_API_KEY      # once, paste the Resend API key
+npx wrangler secret put LEAD_EMAIL_FROM     # after the domain is verified in Resend
 ```
 
 `npm run preview` runs the Cloudflare build on your computer first.
-For local testing of the Telegram secrets, copy `.dev.vars.example` to `.dev.vars`.
+For local testing of these secrets, copy `.dev.vars.example` to `.dev.vars`.
 
 ## To do before launch
 

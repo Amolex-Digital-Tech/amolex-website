@@ -1,2 +1,10 @@
 TELEGRAM_BOT_TOKEN=
 TELEGRAM_CHAT_ID=
+
+# Email every lead through Resend (optional). Create an API key at resend.com.
+RESEND_API_KEY=
+# Who receives the lead emails (comma-separate several). Default: contact@amolexdigitaltech.com
+LEAD_EMAIL_TO=
+# Sender. Leave empty until your domain is verified in Resend; then use e.g.
+# Amolex Website <website@amolexdigitaltech.com>
+LEAD_EMAIL_FROM=

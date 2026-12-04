@@ -4,6 +4,7 @@ import { Icon, Tile } from "@/components/Icon";
 import { Receipt } from "@/components/Receipt";
 import { LogoMarquee, Statement, StickyBar, Testimonials } from "@/components/Sections";
 import { ViewTargetBuilder } from "@/components/forms/ViewTargetBuilder";
+import { CountUp } from "@/components/CountUp";
 import { projects } from "@/lib/site";
 
 const homeServices = [
@@ -27,19 +28,36 @@ export default function Home() {
   const birhan = projects.find((p) => p.client.startsWith("Birhan"))!;
   return (
     <>
-      <section id="builder" className="hero bg-soft" style={{ paddingBottom: 72, borderBottom: "1px solid #eef1ee" }}>
-        <div className="container stack" style={{ gap: 36 }}>
-          <div className="between" style={{ gap: 32 }}>
-            <div className="stack" style={{ gap: 18, maxWidth: 760 }}>
-              <span className="pill"><span className="dot" /> Result-based digital agency in Addis Ababa</span>
-              <h1 className="h1" style={{ fontSize: "clamp(48px, 6.6vw, 80px)" }}>Pick your number. <span className="accent">We&apos;ll put Addis in front of it.</span></h1>
-              <p className="lead">Other agencies sell you posts. We agree a view target with you up front, then we&apos;re accountable for hitting it.</p>
+      <section id="builder" className="hero home-hero" style={{ paddingBottom: 72, borderBottom: "1px solid #eef1ee" }}>
+        <div className="mesh" aria-hidden="true"><span className="blob b1" /><span className="blob b2" /><span className="blob b3" /></div>
+        <div className="container stack" style={{ gap: 48, position: "relative" }}>
+          <div className="home-hero-grid">
+            <div className="stack" style={{ gap: 22 }}>
+              <span className="pill glass-pill"><span className="dot pulse" /> Result-based digital agency in Addis Ababa</span>
+              <h1 className="home-h1">
+                Pick your{" "}
+                <span className="scribble">
+                  number.
+                  <svg viewBox="0 0 300 24" preserveAspectRatio="none" aria-hidden="true"><path d="M4 16 C 60 4, 140 4, 200 12 S 280 20, 296 8" /></svg>
+                </span>
+                <br />
+                <span className="accent">We&apos;ll put Addis</span>
+                <br />
+                <span className="accent">in front of it.</span>
+              </h1>
+              <p className="lead" style={{ fontSize: 20, maxWidth: 560 }}>Other agencies sell you posts. We agree a view target with you up front, then we&apos;re accountable for hitting it.</p>
             </div>
-            <div className="card row" style={{ gap: 14, padding: "14px 18px", flexWrap: "nowrap" }}>
-              <Image src="/logos/maryland.png" alt="" width={44} height={44} style={{ objectFit: "contain" }} />
-              <div>
-                <p style={{ fontWeight: 800, color: "var(--ink)", fontSize: 20, lineHeight: 1.1 }}>2.46M views in 7 days</p>
-                <p className="tiny">Maryland International College</p>
+
+            <div className="proof-stage" aria-label="Maryland International College: 2.46 million views in 7 days">
+              <span className="ring r1" aria-hidden="true" />
+              <span className="ring r2" aria-hidden="true" />
+              <div className="proof-card glass">
+                <div className="row" style={{ gap: 12, flexWrap: "nowrap" }}>
+                  <span className="proof-logo"><Image src="/logos/maryland.png" alt="" width={48} height={48} style={{ objectFit: "contain" }} /></span>
+                  <p style={{ fontWeight: 700, color: "var(--ink)", lineHeight: 1.25 }}>Maryland International College</p>
+                </div>
+                <p className="proof-num"><CountUp to={2.46} decimals={2} suffix="M" /></p>
+                <p className="proof-label">views in 7 days</p>
               </div>
             </div>
           </div>

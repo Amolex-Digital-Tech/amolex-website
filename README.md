@@ -47,7 +47,5 @@ For local testing of the Telegram secrets, copy `.dev.vars.example` to `.dev.var
 ## To do before launch
 
 - Replace team initials with photos (`app/about/page.tsx`)
-- Name the company behind `public/logos/sun-waves.png` (`lib/site.ts`)
-- Add a Birhan Ethiopia Clinic logo
 - Replace the sample article text with the published post
 - Add the full text of the two "Coming soon" articles

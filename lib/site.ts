@@ -35,7 +35,7 @@ export const clients = [
   { file: "pestan.png", name: "Pestan, powered by Ethioder" },
   { file: "alx.png", name: "ALX Ethiopia" },
   { file: "jgud.png", name: "JGUD Auto Spareparts" },
-  { file: "sun-waves.png", name: "Client logo" }, // TODO: add the company name for this logo
+  { file: "birhan.png", name: "Birhan Ethiopia Clinic" },
 ];
 
 export const stats = {
@@ -73,7 +73,7 @@ export type Project = {
 };
 
 export const projects: Project[] = [
-  { cat: "marketing", client: "Birhan Ethiopia Clinic", tag: "Healthcare", rows: [["Engagement", "3 months"], ["Service", "Social media"], ["Content", "Helpful posts"]], totalLabel: "Total views", total: "3.5M+", logos: [] },
+  { cat: "marketing", client: "Birhan Ethiopia Clinic", tag: "Healthcare", rows: [["Engagement", "3 months"], ["Service", "Social media"], ["Content", "Helpful posts"]], totalLabel: "Total views", total: "3.5M+", logos: ["birhan.png"] },
   { cat: "marketing", client: "Maryland International College", tag: "Education", rows: [["Campaign length", "7 days"], ["People reached", "1.2M+"], ["Clicked to learn more", "147"]], totalLabel: "Total views", total: "2.46M", logos: ["maryland.png"] },
   { cat: "video", client: "Kohler, Baijia and Pestan, powered by Ethioder", tag: "Video", rows: [["Service", "Full video production"], ["Purpose", "Brand promotion"]], totalLabel: "Brands", total: "3", logos: ["kohler.png", "baijia.png", "pestan.png"] },
   { cat: "video", client: "Leadwell Education", tag: "Events", rows: [["Service", "Event production"], ["Service", "Digital marketing"]], totalLabel: "Services", total: "2", logos: ["leadwell.png"] },

@@ -43,6 +43,7 @@ export function Header() {
     <>
       <header className={`hdr${scrolled ? " hdr-scrolled" : ""}`}>
         <div className="hdr-bar">
+          <div className="hdr-inner">
           <Link href="/" aria-label="Amolex Digital Tech home" className="hdr-logo">
             <Image src="/logo.png" alt="Amolex Digital Tech" width={110} height={41} priority style={{ height: 41, width: "auto" }} />
           </Link>
@@ -56,14 +57,11 @@ export function Header() {
           </nav>
 
           <div className="hdr-actions">
-            <a href={`tel:${site.phoneMain}`} className="hdr-phone" aria-label={`Call ${site.phones[0]}`}>
-              <Icon name="phone" size={16} /> <span>{site.phones[0]}</span>
-            </a>
-            <Link href="/contact" className="btn btn-primary hdr-cta">Get your plan</Link>
             <button type="button" className="hdr-menu hdr-menu-open" aria-expanded={open} aria-controls="site-menu" onClick={() => setOpen(true)}>
               <span className="hdr-burger" aria-hidden="true"><i /><i /></span>
               <span className="hdr-menu-label">Menu</span>
             </button>
+          </div>
           </div>
         </div>
       </header>

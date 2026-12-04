@@ -51,7 +51,7 @@ button { font-family: inherit; }
     radial-gradient(circle at 8% 100%, rgba(14, 77, 54, 0.07), transparent 45%);
   border-bottom: 1px solid #eef1ee;
 }
-.hero { padding: 136px 5vw 80px; }
+.hero { padding: 150px 5vw 80px; }
 .h1 { font-size: clamp(44px, 6.2vw, 72px); line-height: 0.98; letter-spacing: -0.035em; }
 .h2 { font-size: clamp(34px, 4.2vw, 52px); }
 .h3 { font-size: 22px; letter-spacing: -0.02em; }
@@ -112,30 +112,25 @@ a.card:hover { transform: translateY(-3px); box-shadow: 0 1px 2px rgba(16, 24, 4
 .error { font-size: 13px; color: var(--error); }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
-/* Header: ordinary full-width bar, very transparent liquid glass */
-.hdr { position: fixed; top: 0; left: 0; right: 0; z-index: 40; isolation: isolate;
-  background: linear-gradient(180deg, rgba(255, 255, 255, 0.22), rgba(255, 255, 255, 0.06));
-  backdrop-filter: blur(18px) saturate(185%) brightness(1.04); -webkit-backdrop-filter: blur(18px) saturate(185%) brightness(1.04);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.55);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.7), inset 0 -1px 0 rgba(14, 77, 54, 0.05);
-  transition: background 0.3s, box-shadow 0.3s; }
-.hdr::before { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
-  background: radial-gradient(60% 180% at 18% -60%, rgba(255, 255, 255, 0.55), transparent 60%), radial-gradient(40% 160% at 92% 160%, rgba(201, 163, 106, 0.1), transparent 60%); }
-.hdr::after { content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 1px; pointer-events: none; background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.95) 30%, rgba(255, 255, 255, 0.95) 70%, transparent); }
-.hdr-scrolled { backdrop-filter: blur(26px) saturate(190%) brightness(1.05); -webkit-backdrop-filter: blur(26px) saturate(190%) brightness(1.05); background: linear-gradient(180deg, rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0.32)); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.8), 0 10px 30px -18px rgba(16, 24, 40, 0.25); }
-.hdr-bar { max-width: 1280px; margin: 0 auto; height: 76px; padding: 0 5vw; display: flex; align-items: center; gap: 24px; transition: height 0.25s; }
-.hdr-scrolled .hdr-bar { height: 66px; }
+/* Header: white bar inside a frosted glass frame */
+.hdr { position: fixed; top: 0; left: 0; right: 0; z-index: 40; padding: 14px 3vw; pointer-events: none; transition: padding 0.25s; }
+.hdr-scrolled { padding-top: 8px; padding-bottom: 8px; }
+.hdr-bar { pointer-events: auto; max-width: 1320px; margin: 0 auto; padding: 7px; border-radius: 30px;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.42), rgba(255, 255, 255, 0.16));
+  backdrop-filter: blur(16px) saturate(180%); -webkit-backdrop-filter: blur(16px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  box-shadow: 0 14px 40px -20px rgba(16, 24, 40, 0.28), inset 0 1px 1px rgba(255, 255, 255, 0.8); }
+.hdr-inner { display: flex; align-items: center; gap: 24px; height: 72px; padding: 0 28px 0 36px; border-radius: 23px; background: #fff;
+  box-shadow: 0 1px 2px rgba(16, 24, 40, 0.06), 0 4px 14px -6px rgba(16, 24, 40, 0.12); transition: height 0.25s; }
+.hdr-scrolled .hdr-inner { height: 62px; }
 .hdr-logo { flex: none; display: flex; }
-.hdr-nav { display: flex; align-items: center; gap: 2px; margin: 0 auto; }
-.hdr-link { position: relative; padding: 9px 14px; border-radius: 999px; color: var(--ink); text-decoration: none; font-weight: 600; font-size: 15px; transition: background 0.2s, color 0.2s; }
-.hdr-link:hover { background: rgba(255, 255, 255, 0.45); color: var(--green); }
-.hdr-link.on { color: var(--green); background: rgba(255, 255, 255, 0.55); box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.9), 0 2px 8px -4px rgba(16, 24, 40, 0.18); }
+.hdr-nav { display: flex; align-items: center; gap: 6px; margin-left: auto; }
+.hdr-link { position: relative; padding: 9px 14px; border-radius: 999px; color: #4a5a53; text-decoration: none; font-weight: 600; font-size: 15px; transition: background 0.2s, color 0.2s; }
+.hdr-link:hover { background: var(--mint); color: var(--green); }
+.hdr-link.on { color: var(--green); background: var(--mint); }
 .hdr-link.on::after { content: ""; position: absolute; left: 50%; bottom: 3px; width: 4px; height: 4px; margin-left: -2px; border-radius: 50%; background: var(--gold); }
 .hdr-menu-open { display: none !important; }
-.hdr-actions { flex: none; display: flex; align-items: center; gap: 14px; }
-.hdr-phone { display: inline-flex; align-items: center; gap: 8px; color: var(--ink); text-decoration: none; font-weight: 600; font-size: 14px; white-space: nowrap; }
-.hdr-phone:hover { color: var(--green); }
-.hdr-cta { min-height: 44px; padding: 0 20px; font-size: 15px; box-shadow: none; }
+.hdr-actions { display: none; }
 .hdr-menu { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 16px 0 14px; border-radius: 999px; border: 1.5px solid var(--ink); background: var(--ink); color: #fff; font-weight: 700; font-size: 15px; cursor: pointer; white-space: nowrap; }
 .hdr-burger { display: inline-flex; flex-direction: column; gap: 5px; width: 18px; }
 .hdr-burger i { display: block; height: 2px; background: currentColor; border-radius: 2px; transition: width 0.2s; }
@@ -238,19 +233,17 @@ details p { margin-top: 10px; font-size: 15px; }
 .span-7 { grid-column: span 7; }
 
 @media (max-width: 900px) {
-  .hdr-nav, .hdr-phone span { display: none; }
+  .hdr-nav { display: none; }
   .hdr-menu-open { display: inline-flex !important; }
-  .hdr-actions { margin-left: auto; }
+  .hdr-actions { display: flex; margin-left: auto; }
   .bento { grid-template-columns: minmax(0, 1fr) !important; }
   .bento > * { grid-column: auto !important; grid-row: auto !important; }
   .hero { padding-top: 110px; }
-  .hdr-bar { height: 66px; }
+  .hdr-inner { height: 62px; padding: 0 8px 0 18px; }
   .menu-note { display: none; }
   .menu-link { grid-template-columns: 40px minmax(0, 1fr); }
 }
 @media (max-width: 600px) {
-  .hdr-cta { display: none; }
-  .hdr-actions { gap: 8px; }
   .section { padding: 64px 5vw; }
   .btn-lg { white-space: normal; text-align: center; line-height: 1.25; padding: 10px 22px; }
   .sticky-bar .inner { padding-left: 16px; gap: 8px; }

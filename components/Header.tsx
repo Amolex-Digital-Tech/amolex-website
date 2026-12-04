@@ -39,18 +39,22 @@ export function Header() {
 
   useEffect(() => setOpen(false), [path]);
 
+  const toTopIfHere = (href: string) => () => {
+    if (href === path) { setOpen(false); window.scrollTo({ top: 0, behavior: "smooth" }); }
+  };
+
   return (
     <>
       <header className={`hdr${scrolled ? " hdr-scrolled" : ""}`}>
         <div className="hdr-bar">
           <div className="hdr-inner">
-          <Link href="/" aria-label="Amolex Digital Tech home" className="hdr-logo">
+          <Link href="/" aria-label="Amolex Digital Tech home" className="hdr-logo" onClick={toTopIfHere("/")}>
             <Image src="/logo.png" alt="Amolex Digital Tech" width={110} height={41} priority style={{ height: 41, width: "auto" }} />
           </Link>
 
           <nav aria-label="Main" className="hdr-nav">
             {nav.map((n) => (
-              <Link key={n.href} href={n.href} className={`hdr-link${isActive(n.href) ? " on" : ""}`} aria-current={isActive(n.href) ? "page" : undefined}>
+              <Link key={n.href} href={n.href} onClick={toTopIfHere(n.href)} className={`hdr-link${isActive(n.href) ? " on" : ""}`} aria-current={isActive(n.href) ? "page" : undefined}>
                 {n.label}
               </Link>
             ))}
@@ -76,7 +80,7 @@ export function Header() {
         <div className="menu-body">
           <nav aria-label="Main" className="menu-links">
             {nav.map((n, i) => (
-              <Link key={n.href} href={n.href} className={`menu-link${isActive(n.href) ? " on" : ""}`} aria-current={isActive(n.href) ? "page" : undefined} tabIndex={open ? 0 : -1} style={{ transitionDelay: open ? `${80 + i * 50}ms` : "0ms" }}>
+              <Link key={n.href} href={n.href} onClick={toTopIfHere(n.href)} className={`menu-link${isActive(n.href) ? " on" : ""}`} aria-current={isActive(n.href) ? "page" : undefined} tabIndex={open ? 0 : -1} style={{ transitionDelay: open ? `${80 + i * 50}ms` : "0ms" }}>
                 <span className="menu-num">0{i + 1}</span>
                 <span className="menu-name">{n.label}</span>
                 <span className="menu-note">{LINK_NOTES[n.href]}</span>

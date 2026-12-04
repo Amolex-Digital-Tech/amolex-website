@@ -1,0 +1,48 @@
+import Link from "next/link";
+import { site } from "@/lib/site";
+import { Icon } from "./Icon";
+import { CallbackForm } from "./forms/CallbackForm";
+
+export function Footer() {
+  return (
+    <footer className="site-footer">
+      <div className="inner">
+        <div className="container" style={{ display: "flex", flexWrap: "wrap", gap: 48, justifyContent: "space-between" }}>
+          <div className="stack" style={{ flex: "1 1 360px", maxWidth: 460, gap: 20 }}>
+            <p style={{ fontSize: 30, fontWeight: 800, color: "#fff", lineHeight: 1.15, letterSpacing: "-.02em" }}>Ready to grow? Let&apos;s agree your target.</p>
+            <p>Result-based digital marketing and technology, founded by engineers in Addis Ababa.</p>
+            <CallbackForm />
+          </div>
+          <div style={{ flex: "2 1 520px", display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(150px, 1fr))", gap: 32 }}>
+            <div className="stack" style={{ gap: 12 }}>
+              <p className="footer-title">Company</p>
+              <Link href="/about">About us</Link>
+              <Link href="/portfolio">Portfolio</Link>
+              <Link href="/blog">Blog</Link>
+              <Link href="/contact">Contact</Link>
+            </div>
+            <div className="stack" style={{ gap: 12 }}>
+              <p className="footer-title">Services</p>
+              <Link href="/services">Digital marketing</Link>
+              <Link href="/services">Web development</Link>
+              <Link href="/services">Mobile apps</Link>
+              <Link href="/services">AI automation</Link>
+              <Link href="/services#plans">Growth plans</Link>
+            </div>
+            <div className="stack" style={{ gap: 12 }}>
+              <p className="footer-title">Contact</p>
+              <a href={`tel:${site.phoneMain}`} className="row" style={{ gap: 8 }}><Icon name="phone" size={16} /> {site.phones[0]}</a>
+              <a href={`mailto:${site.email}`} className="row" style={{ gap: 8, overflowWrap: "anywhere" }}><Icon name="mail" size={16} /> {site.email}</a>
+              <p className="row" style={{ gap: 8, alignItems: "flex-start" }}><Icon name="pin" size={16} /> {site.addressShort}</p>
+            </div>
+          </div>
+        </div>
+        <div className="container" style={{ marginTop: 48, padding: "20px 0", borderTop: "1px solid rgba(255,255,255,.1)", display: "flex", justifyContent: "space-between", gap: 16, flexWrap: "wrap", fontSize: 14 }}>
+          <p>© {new Date().getFullYear()} Amolex Digital Tech. All rights reserved.</p>
+          <p className="row" style={{ gap: 8 }}><span className="dot" style={{ background: "#4ade80" }} /> 24/7 client support</p>
+        </div>
+        <p aria-hidden="true" className="container wordmark">amolex</p>
+      </div>
+    </footer>
+  );
+}

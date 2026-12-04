@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import { Icon, Tile } from "@/components/Icon";
 import { ContactWizard } from "@/components/forms/ContactWizard";
-import { site } from "@/lib/site";
+import { site, tel } from "@/lib/site";
+import { SocialLinks } from "@/components/Social";
 
 export const metadata: Metadata = {
   title: "Contact Us: Get Your Growth Plan",
@@ -11,7 +12,8 @@ export const metadata: Metadata = {
 };
 
 const ways = [
-  { href: `tel:${site.phoneMain}`, icon: "phone", label: "Call or Telegram", value: site.phones[0] },
+  { href: tel(site.phones[0]), icon: "phone", label: "Call us", value: site.phones[0] },
+  { href: site.telegramChat, icon: "send", label: "Message us on Telegram", value: site.phones[0] },
   { href: `mailto:${site.email}`, icon: "mail", label: "Email", value: site.email },
   { href: "#visit", icon: "pin", label: "Visit us", value: site.addressShort },
 ];
@@ -33,14 +35,17 @@ export default function Contact() {
             <p className="lead" style={{ maxWidth: 480 }}>Answer three quick questions and we&apos;ll call you back with a plan and a target for your business.</p>
             <div className="stack" style={{ gap: 10, marginTop: 8 }}>
               {ways.map((w) => (
-                <a key={w.label} href={w.href} className="card card-flat row" style={{ padding: "18px 20px", gap: 16, textDecoration: "none", flexWrap: "nowrap" }}>
+                <a key={w.label} href={w.href} {...(w.href.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {})} className="card card-flat row" style={{ padding: "18px 20px", gap: 16, textDecoration: "none", flexWrap: "nowrap" }}>
                   <Tile name={w.icon} />
                   <div style={{ flex: 1 }}><p style={{ fontSize: 13 }}>{w.label}</p><p style={{ fontWeight: 800, color: "var(--ink)", fontSize: 18, overflowWrap: "anywhere" }}>{w.value}</p></div>
                   <span style={{ color: "var(--green)", display: "flex" }}><Icon name="arrow" size={20} /></span>
                 </a>
               ))}
             </div>
-            <p className="small row" style={{ gap: 8 }}><span className="dot" /> Other numbers: {site.phones.slice(1).join(" · ")}</p>
+            <p className="small row" style={{ gap: 8 }}><span className="dot" /> Other numbers:{" "}
+              {site.phones.slice(1).map((ph, i) => (<span key={ph}>{i > 0 && " · "}<a className="contact-link" href={tel(ph)} style={{ fontWeight: 700, color: "var(--ink)" }}>{ph}</a></span>))}
+            </p>
+            <div className="row" style={{ gap: 14 }}><span className="small" style={{ fontWeight: 700, color: "var(--ink)" }}>Follow us</span><SocialLinks /></div>
           </div>
           <div className="card form-card" style={{ flex: "1.1 1 460px", padding: 36, boxShadow: "0 1px 2px rgba(16,24,40,.04), 0 32px 64px -28px rgba(16,24,40,.28)" }}>
             <ContactWizard />
@@ -87,14 +92,15 @@ export default function Contact() {
         <div className="container card card-flat row" style={{ padding: 0, overflow: "hidden", gap: 0, alignItems: "stretch" }}>
           <div className="stack" style={{ flex: "1 1 380px", padding: 40, gap: 14 }}>
             <h2 className="h2" style={{ fontSize: 36 }}>Visit our office</h2>
-            {[["pin", site.address], ["phone", site.phones[0]], ["mail", site.email]].map(([i, t]) => (
-              <p key={i} className="row" style={{ gap: 12, color: "var(--ink)", flexWrap: "nowrap", alignItems: "flex-start" }}><span style={{ color: "var(--green)", display: "flex", flex: "none" }}><Icon name={i} size={20} /></span>{t}</p>
+            {[["pin", site.address, site.mapsUrl], ["phone", site.phones[0], tel(site.phones[0])], ["mail", site.email, `mailto:${site.email}`]].map(([i, t, href]) => (
+              <a key={i} href={href} {...(i === "pin" ? { target: "_blank", rel: "noopener noreferrer" } : {})} className="row contact-link" style={{ gap: 12, color: "var(--ink)", flexWrap: "nowrap", alignItems: "flex-start", overflowWrap: "anywhere" }}><span style={{ color: "var(--green)", display: "flex", flex: "none" }}><Icon name={i} size={20} /></span>{t}</a>
             ))}
+            <a href={site.mapsUrl} target="_blank" rel="noopener noreferrer" className="btn btn-primary" style={{ alignSelf: "flex-start", marginTop: 6 }}><Icon name="pin" size={18} /> Get directions</a>
           </div>
           <div style={{ flex: "1.4 1 420px", minHeight: 320 }}>
             <iframe
               title="Amolex Digital Tech office on the map"
-              src="https://www.google.com/maps?q=ORDA+Building+Legehar+Addis+Ababa&output=embed"
+              src={site.mapsEmbed}
               style={{ border: 0, width: "100%", height: "100%", minHeight: 320, display: "block" }}
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"

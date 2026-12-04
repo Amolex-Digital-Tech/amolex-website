@@ -10,7 +10,24 @@ export const site = {
   phoneMain: "+251987199362",
   address: "Amhara Bank HQ Building (ORDA Building), 15th Floor, Legehar, Addis Ababa, Ethiopia",
   addressShort: "ORDA Building, 15th Floor, Legehar",
+  // Opens Google Maps (app on phones) at the office
+  mapsUrl: "https://www.google.com/maps/search/?api=1&query=Amhara+Bank+Headquarters+ORDA+Building%2C+Legehar%2C+Addis+Ababa",
+  mapsEmbed: "https://www.google.com/maps?q=Amhara+Bank+Headquarters+ORDA+Building,+Legehar,+Addis+Ababa&output=embed",
+  // Opens a Telegram chat with the main number
+  telegramChat: "https://t.me/+251987199362",
 };
+
+/** Turns "+251 987 199 362" into a working "tel:+251987199362" link. */
+export const tel = (phone: string) => `tel:${phone.replace(/[^\d+]/g, "")}`;
+
+// Social media pages. Change a link here and it updates everywhere on the site.
+export const socials = [
+  { name: "Facebook", icon: "facebook", href: "https://www.facebook.com/profile.php?id=61564791870925" },
+  { name: "Instagram", icon: "instagram", href: "https://www.instagram.com/p/DVYtTOCDAux/" }, // TODO: replace with the profile link, e.g. https://www.instagram.com/<username>/
+  { name: "LinkedIn", icon: "linkedin", href: "https://www.linkedin.com/company/107979125/" },
+  { name: "TikTok", icon: "tiktok", href: "https://www.tiktok.com/@ghion_marketing" }, // TODO: confirm this is the right account
+  { name: "Telegram", icon: "telegram", href: "https://t.me/ghion_marketing" }, // TODO: confirm this is the right channel
+] as const;
 
 export const nav = [
   { href: "/", label: "Home" },

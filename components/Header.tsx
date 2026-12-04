@@ -7,6 +7,7 @@ import { useEffect, useState } from "react";
 import { nav, site } from "@/lib/site";
 import { Icon } from "./Icon";
 import { CallbackForm } from "./forms/CallbackForm";
+import { SocialLinks } from "./Social";
 
 const LINK_NOTES: Record<string, string> = {
   "/": "Pick your number",
@@ -89,9 +90,10 @@ export function Header() {
           </nav>
           <aside className="menu-side">
             <p className="menu-side-title">Talk to us</p>
-            <a href={`tel:${site.phoneMain}`} className="menu-contact" tabIndex={open ? 0 : -1}><span className="tile tile-white"><Icon name="phone" size={22} /></span><span><small>Call or Telegram</small>{site.phones[0]}</span></a>
-            <a href={`mailto:${site.email}`} className="menu-contact" tabIndex={open ? 0 : -1}><span className="tile tile-white"><Icon name="mail" size={22} /></span><span><small>Email</small>{site.email}</span></a>
-            <p className="menu-contact"><span className="tile tile-white"><Icon name="pin" size={22} /></span><span><small>Office</small>{site.addressShort}</span></p>
+            <a href={`tel:${site.phoneMain}`} className="menu-contact" tabIndex={open ? 0 : -1}><span className="tile tile-white"><Icon name="phone" size={22} /></span><span><small>Call us</small>{site.phones[0]}</span></a>
+            <a href={`mailto:${site.email}`} className="menu-contact" tabIndex={open ? 0 : -1}><span className="tile tile-white"><Icon name="mail" size={22} /></span><span><small>Email</small>{site.email.split("@")[0]}@<wbr />{site.email.split("@")[1]}</span></a>
+            <a href={site.mapsUrl} target="_blank" rel="noopener noreferrer" className="menu-contact" tabIndex={open ? 0 : -1}><span className="tile tile-white"><Icon name="pin" size={22} /></span><span><small>Office · open in Maps</small>{site.addressShort}</span></a>
+            <SocialLinks tone="dark" />
             <div className="menu-callback">
               <p style={{ color: "#fff", fontWeight: 700, marginBottom: 10 }}>Or leave your number. We&apos;ll call you.</p>
               <CallbackForm />

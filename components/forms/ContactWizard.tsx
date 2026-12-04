@@ -45,7 +45,7 @@ export function ContactWizard() {
             <p key={a} className="between" style={{ alignItems: "center", gap: 12 }}><span>{a}</span><b style={{ color: "var(--ink)" }}>{b}</b></p>
           ))}
         </div>
-        <p>The Amolex team will contact you to talk through your goal. Want to talk now? Call {site.phones[0]}.</p>
+        <p>The Amolex team will contact you to talk through your goal. Want to talk now? Call <a href={`tel:${site.phoneMain}`} style={{ fontWeight: 700, color: "inherit" }}>{site.phones[0]}</a>.</p>
       </div>
     );
   }
@@ -96,7 +96,7 @@ export function ContactWizard() {
             {METHODS.map((m) => <button key={m} type="button" className={`chip${m === method ? " on" : ""}`} aria-pressed={m === method} onClick={() => setMethod(m)}>{m}</button>)}
           </div>
           {state === "invalid" && <p className="error" role="alert">Add your phone number or Telegram username so we can reach you.</p>}
-          {state === "failed" && <p className="error" role="alert">Something went wrong. Please call us on {site.phones[0]}.</p>}
+          {state === "failed" && <p className="error" role="alert">Something went wrong. Please call us on <a href={`tel:${site.phoneMain}`} style={{ fontWeight: 700, color: "inherit" }}>{site.phones[0]}</a>.</p>}
         </div>
       )}
 

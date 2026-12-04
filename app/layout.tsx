@@ -6,7 +6,7 @@ import "@fontsource-variable/source-serif-4/opsz-italic.css";
 import "./globals.css";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
-import { site } from "@/lib/site";
+import { socials, site } from "@/lib/site";
 
 
 export const metadata: Metadata = {
@@ -33,6 +33,8 @@ const jsonLd = {
   description: site.description,
   image: `${site.url}/logo.png`,
   areaServed: "Addis Ababa, Ethiopia",
+  hasMap: site.mapsUrl,
+  sameAs: socials.map((x) => x.href).filter((h) => !h.includes("/p/")),
   address: {
     "@type": "PostalAddress",
     streetAddress: "Amhara Bank HQ Building (ORDA Building), 15th Floor, Legehar",

@@ -106,7 +106,7 @@ export default function About() {
             </div>
             <div className="stack" style={{ padding: "20px 28px", gap: 12, fontSize: 15, color: "var(--ink)" }}>
               <span className="row" style={{ gap: 10 }}><span style={{ color: "var(--green)", display: "flex" }}><Icon name="cog" size={18} /></span> Founded by engineers</span>
-              <span className="row" style={{ gap: 10 }}><span style={{ color: "var(--green)", display: "flex" }}><Icon name="pin" size={18} /></span> {site.addressShort}</span>
+              <span className="row" style={{ gap: 10 }}><span style={{ color: "var(--green)", display: "flex" }}><Icon name="pin" size={18} /></span> <a className="contact-link" href={site.mapsUrl} target="_blank" rel="noopener noreferrer">{site.addressShort}</a></span>
               <span className="row" style={{ gap: 10 }}><span className="dot" style={{ margin: "0 5px" }} /> 24/7 client support</span>
             </div>
           </div>

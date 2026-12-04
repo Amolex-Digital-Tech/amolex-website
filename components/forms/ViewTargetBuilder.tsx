@@ -71,7 +71,7 @@ export function ViewTargetBuilder() {
           <div className="stack" style={{ gap: 16, padding: "24px 0" }}>
             <span className="tile tile-green" style={{ width: 64, height: 64, borderRadius: "50%" }}><Icon name="check" size={30} /></span>
             <p style={{ fontSize: 32, fontWeight: 800, color: "var(--ink)", lineHeight: 1.1 }}>Your {plan.views} views plan is on its way.</p>
-            <p>The Amolex team will contact you with a plan for more {OUTCOME[industry]}. Prefer to talk now? Call +251 987 199 362.</p>
+            <p>The Amolex team will contact you with a plan for more {OUTCOME[industry]}. Prefer to talk now? Call <a href="tel:+251987199362" style={{ fontWeight: 700, color: "inherit" }}>+251 987 199 362</a>.</p>
           </div>
         ) : (
           <form onSubmit={submit} className="stack" style={{ gap: 22 }}>
@@ -104,7 +104,7 @@ export function ViewTargetBuilder() {
               <label htmlFor="ld-phone" className="sr-only">Phone or Telegram</label>
               <input id="ld-phone" className="input" value={phone} onChange={(e) => setPhone(e.target.value)} placeholder="Phone or Telegram, e.g. 09…" autoComplete="tel" />
               {state === "invalid" && <p className="error" role="alert">Add a phone number or Telegram username so we can reach you.</p>}
-              {state === "failed" && <p className="error" role="alert">Something went wrong. Please call us on +251 987 199 362.</p>}
+              {state === "failed" && <p className="error" role="alert">Something went wrong. Please call us on <a href="tel:+251987199362" style={{ fontWeight: 700, color: "inherit" }}>+251 987 199 362</a>.</p>}
               <button type="submit" className="btn btn-primary btn-lg" disabled={state === "sending"}>
                 {state === "sending" ? "Sending…" : `Lock in ${plan.views} views for my business`} <Icon name="arrow" size={18} />
               </button>

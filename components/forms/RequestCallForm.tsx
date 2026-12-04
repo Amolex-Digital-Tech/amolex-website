@@ -54,11 +54,11 @@ export function RequestCallForm({ source, askIndustry = false }: { source: strin
         <input id={`${source}-phone`} className="input" value={phone} onChange={(e) => setPhone(e.target.value)} placeholder="09…" autoComplete="tel" />
       </label>
       {state === "invalid" && <p className="error" role="alert">Add a phone number or Telegram username so we can reach you.</p>}
-      {state === "failed" && <p className="error" role="alert">Something went wrong. Please call us on +251 987 199 362.</p>}
+      {state === "failed" && <p className="error" role="alert">Something went wrong. Please call us on <a href="tel:+251987199362" style={{ fontWeight: 700, color: "inherit" }}>+251 987 199 362</a>.</p>}
       <button type="submit" className="btn btn-primary btn-lg" disabled={state === "sending"}>
         {state === "sending" ? "Sending…" : "Request a call"} <Icon name="arrow" size={18} />
       </button>
-      <p className="tiny center">Or call +251 987 199 362</p>
+      <p className="tiny center">Or call <a href="tel:+251987199362" style={{ fontWeight: 700, color: "inherit" }}>+251 987 199 362</a></p>
     </form>
   );
 }

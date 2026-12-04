@@ -210,10 +210,16 @@ a.card:hover { transform: translateY(-3px); box-shadow: 0 1px 2px rgba(16, 24, 4
 .logo-tile img { max-height: 60px; width: auto; object-fit: contain; }
 
 /* Receipts */
-.receipt-wrap { filter: drop-shadow(0 18px 30px rgba(16, 24, 40, 0.13)); }
-.receipt { background: #fff; padding: 26px 26px 34px; border-radius: 16px 16px 0 0; display: flex; flex-direction: column; gap: 12px; mask-image: radial-gradient(circle at 10px 100%, transparent 9px, #000 10px); mask-size: 20px 100%; mask-position: bottom; -webkit-mask-image: radial-gradient(circle at 10px 100%, transparent 9px, #000 10px); -webkit-mask-size: 20px 100%; -webkit-mask-position: bottom; }
-.dashed { border-top: 2px dashed #e3e9e5; }
-.receipt-row { display: flex; justify-content: space-between; gap: 12px; font-size: 15px; }
+.receipt-wrap { padding-bottom: 10px; }
+.receipt { position: relative; background: #fff; color: #3d4b45; padding: 26px 26px 30px; border-radius: 16px 16px 0 0; display: flex; flex-direction: column; gap: 12px;
+  box-shadow: 0 18px 34px -14px rgba(16, 24, 40, 0.22), 0 1px 3px rgba(16, 24, 40, 0.06);
+  -webkit-font-smoothing: antialiased; backface-visibility: hidden; transform: translateZ(0); }
+/* torn paper edge: white scallops hanging under the card (no mask, so text always paints) */
+.receipt::after { content: ""; position: absolute; left: 0; right: 0; bottom: -10px; height: 10px; pointer-events: none;
+  background: radial-gradient(circle at 10px 0, #fff 9.5px, transparent 10px) 0 0 / 20px 10px repeat-x;
+  filter: drop-shadow(0 4px 3px rgba(16, 24, 40, 0.06)); }
+.dashed { border-top: 2px dashed #dbe3de; }
+.receipt-row { display: flex; justify-content: space-between; gap: 12px; font-size: 15px; color: #3d4b45; }
 .receipt-row b { color: var(--ink); text-align: right; }
 .tag { font-size: 12px; font-weight: 700; color: var(--green); background: var(--mint); padding: 4px 10px; border-radius: 99px; white-space: nowrap; }
 

@@ -35,15 +35,15 @@ export default function Home() {
             <div className="stack" style={{ gap: 22 }}>
               <span className="pill glass-pill"><span className="dot pulse" /> Result-based digital agency in Addis Ababa</span>
               <h1 className="home-h1">
-                Set your{" "}
+                Stop paying for{" "}
                 <span className="scribble">
-                  goal.
+                  posts.
                   <svg viewBox="0 0 300 24" preserveAspectRatio="none" aria-hidden="true"><path d="M4 16 C 60 4, 140 4, 200 12 S 280 20, 296 8" /></svg>
                 </span>
                 <br />
-                <span className="accent">We&apos;ll get your business seen and&nbsp;chosen.</span>
+                <span className="accent">Start paying for results you can&nbsp;count.</span>
               </h1>
-              <p className="lead" style={{ fontSize: 20, maxWidth: 560 }}>Other agencies sell you posts. We agree a view target with you up front, then we&apos;re accountable for hitting it.</p>
+              <p className="lead" style={{ fontSize: 20, maxWidth: 560 }}>We agree a view target with you before we start, then we&apos;re accountable for hitting it.</p>
             </div>
 
             <div className="proof-stage" aria-label="Maryland International College: 2.46 million views in 7 days">

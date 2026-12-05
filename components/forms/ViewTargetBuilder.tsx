@@ -84,7 +84,7 @@ export function ViewTargetBuilder() {
               </div>
             </div>
             <div className="stack" style={{ gap: 12 }}>
-              <Step n={2}>Pick your target</Step>
+              <Step n={2}>Choose your target</Step>
               <div style={{ display: "grid", gridTemplateColumns: "repeat(2, minmax(0, 1fr))", gap: 10 }}>
                 {PLANS.map((p) => {
                   const on = p.id === planId;

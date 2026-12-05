@@ -95,7 +95,7 @@ export default function About() {
             <span className="pill"><Icon name="cog" size={16} /> About Amolex Digital Tech</span>
             <h1 className="h1">Founded by engineers. <span className="accent">Built to get you customers.</span></h1>
             <p className="lead">For more than two years we&apos;ve brought an engineering mindset to marketing in Addis Ababa: every campaign is planned, measured and improved like a system, with a target agreed before we start.</p>
-            <div className="row"><a href="#talk" className="btn btn-primary">Talk to the team <Icon name="arrow" size={18} /></a><Link href="/#builder" className="btn btn-outline">Pick your number</Link></div>
+            <div className="row"><a href="#talk" className="btn btn-primary">Talk to the team <Icon name="arrow" size={18} /></a><Link href="/#builder" className="btn btn-outline">Set your target</Link></div>
           </div>
           <div className="card form-card" style={{ flex: "5 1 360px", padding: 0, overflow: "hidden" }}>
             <div className="between" style={{ alignItems: "center", padding: "24px 28px", borderBottom: "1px solid var(--line)" }}><p style={{ fontWeight: 800, color: "var(--ink)", fontSize: 18 }}>Amolex at a glance</p><span className="tag">Fact sheet</span></div>

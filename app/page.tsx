@@ -35,15 +35,15 @@ export default function Home() {
             <div className="stack" style={{ gap: 22 }}>
               <span className="pill glass-pill"><span className="dot pulse" /> Result-based digital agency in Addis Ababa</span>
               <h1 className="home-h1">
-                Pick your{" "}
+                Set your{" "}
                 <span className="scribble">
-                  number.
+                  target.
                   <svg viewBox="0 0 300 24" preserveAspectRatio="none" aria-hidden="true"><path d="M4 16 C 60 4, 140 4, 200 12 S 280 20, 296 8" /></svg>
                 </span>
                 <br />
-                <span className="accent">We&apos;ll put Addis</span>
+                <span className="accent">We&apos;ll make Addis</span>
                 <br />
-                <span className="accent">in front of it.</span>
+                <span className="accent">see your business.</span>
               </h1>
               <p className="lead" style={{ fontSize: 20, maxWidth: 560 }}>Other agencies sell you posts. We agree a view target with you up front, then we&apos;re accountable for hitting it.</p>
             </div>
@@ -133,13 +133,13 @@ export default function Home() {
         <div className="container banner row" style={{ gap: 40, justifyContent: "space-between", padding: "72px clamp(28px, 5vw, 72px)" }}>
           <div style={{ flex: "1 1 520px" }}>
             <p style={{ fontSize: "clamp(40px, 6vw, 84px)", fontWeight: 800, lineHeight: 0.98, letterSpacing: "-.045em", color: "var(--ink)" }}>Your competitors are already being seen.</p>
-            <p style={{ fontSize: 19, marginTop: 18 }}>Pick your number and we&apos;ll show you how we&apos;ll hit it.</p>
+            <p style={{ fontSize: 19, marginTop: 18 }}>Set your target and we&apos;ll show you how we&apos;ll hit it.</p>
           </div>
-          <a href="#builder" className="btn btn-primary btn-lg" style={{ minHeight: 64 }}>Pick my number <Icon name="arrow" size={20} /></a>
+          <a href="#builder" className="btn btn-primary btn-lg" style={{ minHeight: 64 }}>Set my target <Icon name="arrow" size={20} /></a>
         </div>
       </section>
 
-      <StickyBar text="Ready to be seen across Addis Ababa?" cta="Pick my number" href="/#builder" />
+      <StickyBar text="Ready to be seen across Addis Ababa?" cta="Set my target" href="/#builder" />
     </>
   );
 }

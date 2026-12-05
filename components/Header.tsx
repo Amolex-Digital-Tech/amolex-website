@@ -10,7 +10,7 @@ import { CallbackForm } from "./forms/CallbackForm";
 import { SocialLinks } from "./Social";
 
 const LINK_NOTES: Record<string, string> = {
-  "/": "Pick your number",
+  "/": "Set your target",
   "/about": "Founded by engineers",
   "/services": "Marketing, web, apps, AI",
   "/portfolio": "Read the receipts",

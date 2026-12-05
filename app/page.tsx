@@ -34,14 +34,9 @@ export default function Home() {
           <div className="home-hero-grid">
             <div className="stack" style={{ gap: 22 }}>
               <span className="pill glass-pill"><span className="dot pulse" /> Result-based digital agency in Addis Ababa</span>
-              <h1 className="home-h1">
-                Stop paying for{" "}
-                <span className="scribble">
-                  posts.
-                  <svg viewBox="0 0 300 24" preserveAspectRatio="none" aria-hidden="true"><path d="M4 16 C 60 4, 140 4, 200 12 S 280 20, 296 8" /></svg>
-                </span>
-                <br />
-                <span className="accent">Start paying for results you can&nbsp;count.</span>
+              <h1 className="home-h1 home-h1-bold">
+                <span className="h-old">Stop paying for <s>posts</s>.</span>
+                <span className="h-new">Start paying for <em>results</em> you can&nbsp;count.</span>
               </h1>
               <p className="lead" style={{ fontSize: 20, maxWidth: 560 }}>We agree a view target with you before we start, then we&apos;re accountable for hitting it.</p>
             </div>

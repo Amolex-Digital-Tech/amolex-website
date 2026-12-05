@@ -291,3 +291,11 @@ h1, h2, h3, h4, .h1, .h2, .h3, .home-h1, .statement, .stat-num, .big-num, .proof
 .menu-name { font-size: clamp(34px, 4.6vw, 60px); }
 /* Email addresses stay in the plain font so they read normally */
 a[href^="mailto:"], a[href^="mailto:"] * { font-family: var(--font-sans), system-ui, sans-serif !important; letter-spacing: normal !important; }
+
+/* Home headline: bold modern style (overrides Cinzel for this heading only) */
+h1.home-h1-bold, h1.home-h1-bold * { font-family: var(--font-sans), system-ui, sans-serif !important; letter-spacing: -0.035em !important; }
+h1.home-h1-bold { font-weight: 800; font-size: clamp(38px, 5.4vw, 74px); line-height: 1.03; }
+.home-h1-bold .h-old { display: block; color: #8a9a92; font-weight: 700; }
+.home-h1-bold .h-old s { text-decoration-color: var(--gold); text-decoration-thickness: 0.09em; }
+.home-h1-bold .h-new { display: block; color: var(--ink); }
+.home-h1-bold .h-new em { font-style: normal; color: var(--green); background: linear-gradient(transparent 62%, rgba(201, 163, 106, 0.35) 62%); padding: 0 0.04em; }

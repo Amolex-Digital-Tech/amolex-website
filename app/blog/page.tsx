@@ -6,8 +6,8 @@ import { posts } from "@/lib/site";
 import { hasArticle } from "@/lib/articles";
 
 export const metadata: Metadata = {
-  title: "Insights: Practical Growth Advice for Businesses in Addis Ababa",
-  description: "Short, practical guides on getting more customers in Addis Ababa: marketing strategy, lead generation, branding and choosing a digital marketing company.",
+  title: "Growth Tips for Addis Ababa Businesses",
+  description: "Short, practical guides to getting more customers in Addis Ababa: marketing, lead generation and branding. Want it done for you? Get your growth plan.",
   alternates: { canonical: "/blog" },
 };
 

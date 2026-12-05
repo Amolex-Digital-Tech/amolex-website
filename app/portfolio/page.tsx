@@ -6,8 +6,8 @@ import { RequestCallForm } from "@/components/forms/RequestCallForm";
 import { clients, stats } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Portfolio: Real Results for Addis Ababa Businesses",
-  description: "Campaigns, social media, branding, video and websites for Maryland International College, Birhan Ethiopia Clinic, Hibir Dental, Leadwell Education and more.",
+  title: "Real Results: 2.46M Views in 7 Days",
+  description: "See the numbers we delivered for Maryland International College, Birhan Ethiopia Clinic, Hibir Dental, Leadwell and more. Want results like these? Talk to us.",
   alternates: { canonical: "/portfolio" },
 };
 

@@ -6,8 +6,8 @@ import { site, tel } from "@/lib/site";
 import { SocialLinks } from "@/components/Social";
 
 export const metadata: Metadata = {
-  title: "Contact Us: Get Your Growth Plan",
-  description: `Call ${site.phones[0]}, email ${site.email}, or answer three quick questions and we'll call you back with a plan. Office in Legehar, Addis Ababa.`,
+  title: "Get Your Growth Plan Today",
+  description: `Answer three quick questions and we'll call you back with a plan to get you more customers. Or call ${site.phones[0]} now. Legehar, Addis Ababa.`,
   alternates: { canonical: "/contact" },
 };
 

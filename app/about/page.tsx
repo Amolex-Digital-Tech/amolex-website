@@ -6,8 +6,8 @@ import { RequestCallForm } from "@/components/forms/RequestCallForm";
 import { site, stats, team } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "About Us: An Engineer-Founded Growth Company",
-  description: "Amolex Digital Tech is a result-based digital marketing and technology company in Addis Ababa, founded by engineers. Meet the team and see how we work.",
+  title: "Engineers Who Answer for Your Results",
+  description: "An engineer-founded team in Addis Ababa that agrees a target with you up front and is accountable for hitting it. Meet the people, then get your growth plan.",
   alternates: { canonical: "/about" },
 };
 

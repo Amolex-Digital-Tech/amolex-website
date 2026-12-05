@@ -13,13 +13,12 @@ import { socials, site } from "@/lib/site";
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: "Amolex Digital Tech | Result-Based Digital Marketing Agency in Addis Ababa",
+    default: "Get More Customers in Addis Ababa | Amolex Digital Tech",
     template: "%s | Amolex Digital Tech",
   },
   description: site.description,
   openGraph: { type: "website", siteName: site.name, locale: "en_US", images: ["/media/amolex-ad-poster.jpg"] },
   twitter: { card: "summary_large_image" },
-  icons: { icon: "/logo.png" },
 };
 
 export const viewport: Viewport = { width: "device-width", initialScale: 1, themeColor: "#0e4d36" };

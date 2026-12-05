@@ -6,8 +6,8 @@ import { LogoMarquee } from "@/components/Sections";
 import { services, site, stats } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Services: Digital Marketing, Websites, Apps and AI in Addis Ababa",
-  description: "Digital marketing, branding, web development, mobile apps, e-commerce, software and AI automation in Addis Ababa. One team, with a view target agreed up front.",
+  title: "Services That Bring You Customers",
+  description: "Marketing, branding, video, websites, apps and AI for Addis Ababa businesses, each tied to results you can count. Tell us your goal and get a plan.",
   alternates: { canonical: "/services" },
 };
 

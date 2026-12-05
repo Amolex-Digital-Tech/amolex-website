@@ -4,7 +4,7 @@ export const site = {
   name: "Amolex Digital Tech",
   url: "https://www.amolexdigitaltech.com",
   description:
-    "Result-based digital marketing agency in Addis Ababa. Digital marketing, branding, websites, mobile apps and AI automation, with a view target agreed up front.",
+    "Stop paying for posts. We agree a view target before we start and get your business in front of the right people in Addis Ababa. Call +251 987 199 362.",
   email: "contact@amolexdigitaltech.com",
   phones: ["+251 987 199 362", "+251 907 192 311", "+251 974 238 620"],
   phoneMain: "+251987199362",

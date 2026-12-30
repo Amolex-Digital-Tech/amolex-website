@@ -19,7 +19,8 @@ npm run build && npm start   # production
 | Colours, fonts, spacing | `app/globals.css` |
 | Header and footer | `components/Header.tsx`, `components/Footer.tsx` |
 | Logos, video | `public/logos`, `public/media` |
-| Blog article text | `app/blog/4-step-marketing-framework/page.tsx` (add new articles as new folders and list them in `lib/articles.ts`) |
+| Blog article text | `app/blog/<slug>/page.tsx` (shared design in `components/ArticleLayout.tsx`; list new articles in `lib/site.ts` posts and `lib/articles.ts`) |
+| Service pages text | `lib/serviceDetails.ts` (one shared template: `app/services/[slug]/page.tsx`) |
 
 ## Leads from the forms
 

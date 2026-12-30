@@ -130,7 +130,8 @@ export const posts = [
     category: "Strategy",
     title: "The 4-step framework we use to turn audiences into loyal customers",
     summary: "Awareness, consideration, conversion, retention. What to do at each stage.",
-    minutes: 6,
+    minutes: 2,
+    published: undefined as string | undefined,
     icon: "chart",
   },
   {
@@ -138,7 +139,8 @@ export const posts = [
     category: "Lead generation",
     title: "How brand awareness fuels better lead generation",
     summary: "Why the businesses people already recognise get more, and better, inquiries.",
-    minutes: 6,
+    minutes: 5,
+    published: "2026-12-30" as string | undefined,
     icon: "eye",
   },
   {
@@ -146,7 +148,8 @@ export const posts = [
     category: "Digital marketing",
     title: "How to choose the best digital marketing company in Ethiopia",
     summary: "The questions to ask, the results to expect, and the warning signs to watch for.",
-    minutes: 8,
+    minutes: 6,
+    published: "2026-12-30" as string | undefined,
     icon: "search",
   },
 ] as const;

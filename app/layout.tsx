@@ -13,7 +13,7 @@ import { socials, site } from "@/lib/site";
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: "Get More Customers in Addis Ababa | Amolex Digital Tech",
+    default: "Digital Marketing Agency in Addis Ababa | Amolex Digital Tech",
     template: "%s | Amolex Digital Tech",
   },
   description: site.description,

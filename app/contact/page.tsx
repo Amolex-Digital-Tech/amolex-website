@@ -6,8 +6,8 @@ import { site, tel } from "@/lib/site";
 import { SocialLinks } from "@/components/Social";
 
 export const metadata: Metadata = {
-  title: "Get Your Growth Plan Today",
-  description: `Answer three quick questions and we'll call you back with a plan to get you more customers. Or call ${site.phones[0]} now. Legehar, Addis Ababa.`,
+  title: "Contact Our Addis Ababa Office",
+  description: `Visit our office in Legehar, Addis Ababa, call ${site.phones[0]}, or answer three quick questions and we'll call you back with a plan for your business.`,
   alternates: { canonical: "/contact" },
 };
 
@@ -32,7 +32,7 @@ export default function Contact() {
           <div className="stack" style={{ flex: "1 1 440px", gap: 22 }}>
             <span className="pill"><span className="dot" /> Contact us</span>
             <h1 className="h1">Let&apos;s talk about <span className="accent">your growth.</span></h1>
-            <p className="lead" style={{ maxWidth: 480 }}>Answer three quick questions and we&apos;ll call you back with a plan and a target for your business.</p>
+            <p className="lead" style={{ maxWidth: 480 }}>Talk to our digital marketing and web team in Addis Ababa. Answer three quick questions and we&apos;ll call you back with a plan and a target for your business.</p>
             <div className="stack" style={{ gap: 10, marginTop: 8 }}>
               {ways.map((w) => (
                 <a key={w.label} href={w.href} {...(w.href.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {})} className="card card-flat row" style={{ padding: "18px 20px", gap: 16, textDecoration: "none", flexWrap: "nowrap" }}>

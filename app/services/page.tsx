@@ -6,8 +6,8 @@ import { LogoMarquee } from "@/components/Sections";
 import { services, site, stats } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Services That Bring You Customers",
-  description: "Marketing, branding, video, websites, apps and AI for Addis Ababa businesses, each tied to results you can count. Tell us your goal and get a plan.",
+  title: "Digital Marketing & Web Development Services",
+  description: "Digital marketing, web development, mobile apps, branding, e-commerce and AI automation for businesses in Addis Ababa, all from one engineer-founded team.",
   alternates: { canonical: "/services" },
 };
 
@@ -19,7 +19,7 @@ export default function Services() {
           <div className="stack" style={{ flex: "6 1 480px", gap: 22 }}>
             <span className="pill"><Icon name="layers" size={16} /> Our services</span>
             <h1 className="h1">Everything your business needs to grow. <span className="accent">One team.</span></h1>
-            <p className="lead">Marketing, websites, apps and AI, built by engineers in Addis Ababa.</p>
+            <p className="lead">Digital marketing, web development, mobile apps, branding and AI automation, built by engineers in Addis Ababa.</p>
             <a href="#what" className="btn btn-primary" style={{ alignSelf: "flex-start" }}>See what we do <Icon name="arrow" size={18} /></a>
           </div>
           <div style={{ flex: "5 1 400px", display: "grid", gridTemplateColumns: "repeat(2, minmax(0, 1fr))", gap: 14 }}>

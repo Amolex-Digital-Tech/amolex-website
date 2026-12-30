@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { Icon, Tile } from "@/components/Icon";
@@ -7,6 +8,13 @@ import { ViewTargetBuilder } from "@/components/forms/ViewTargetBuilder";
 import { CountUp } from "@/components/CountUp";
 import { projects } from "@/lib/site";
 import { serviceHref } from "@/lib/serviceDetails";
+
+export const metadata: Metadata = {
+  title: { absolute: "Digital Marketing Agency in Addis Ababa | Amolex Digital Tech" },
+  description: "Amolex Digital Tech is a digital marketing agency in Addis Ababa. We agree a view target before we start and report on it every month. Call +251 987 199 362.",
+  // Canonical for the home page only; not set in the layout so other pages can't inherit it.
+  alternates: { canonical: "/" },
+};
 
 const homeServices = [
   { icon: "megaphone", name: "Digital Marketing", line: "Data-driven strategies that increase visibility, engagement and growth.", big: true },
@@ -39,7 +47,7 @@ export default function Home() {
                 <span className="h-old">Stop paying for <s>posts</s>.</span>
                 <span className="h-new">Start paying for <em>results</em> you can&nbsp;count.</span>
               </h1>
-              <p className="lead" style={{ fontSize: 20, maxWidth: 560 }}>We agree a view target with you before we start, then we&apos;re accountable for hitting it.</p>
+              <p className="lead" style={{ fontSize: 20, maxWidth: 560 }}>A digital marketing agency in Addis Ababa that agrees a view target with you before we start, then answers for hitting it.</p>
             </div>
 
             <div className="proof-stage" aria-label="Maryland International College: 2.46 million views in 7 days">

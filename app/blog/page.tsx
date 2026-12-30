@@ -6,8 +6,8 @@ import { posts } from "@/lib/site";
 import { hasArticle } from "@/lib/articles";
 
 export const metadata: Metadata = {
-  title: "Growth Tips for Addis Ababa Businesses",
-  description: "Short, practical guides to getting more customers in Addis Ababa: marketing, lead generation and branding. Want it done for you? Get your growth plan.",
+  title: "Digital Marketing Tips for Ethiopia",
+  description: "Practical digital marketing tips for businesses in Ethiopia: lead generation, branding and how to choose the right agency, from our Addis Ababa team.",
   alternates: { canonical: "/blog" },
 };
 
@@ -27,7 +27,7 @@ export default function Blog() {
           <div className="stack" style={{ flex: "1 1 600px", gap: 18 }}>
             <span className="pill"><Icon name="book" size={16} /> Amolex Insights</span>
             <h1 style={{ fontSize: "clamp(64px, 10vw, 136px)", lineHeight: 0.9, letterSpacing: "-.055em" }}>Grow <span className="accent">smarter.</span></h1>
-            <p className="lead" style={{ fontSize: 20 }}>Short, practical guides on getting more customers in Addis Ababa.</p>
+            <p className="lead" style={{ fontSize: 20 }}>Short, practical digital marketing guides for businesses in Addis Ababa and across Ethiopia.</p>
           </div>
           <div className="row" style={{ flex: "0 1 420px", gap: 8 }}>
             {["All", "Strategy", "Lead generation", "Branding", "Digital marketing"].map((c, i) => (

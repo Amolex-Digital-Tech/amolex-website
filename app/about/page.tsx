@@ -6,8 +6,8 @@ import { RequestCallForm } from "@/components/forms/RequestCallForm";
 import { site, stats, team } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Engineers Who Answer for Your Results",
-  description: "An engineer-founded team in Addis Ababa that agrees a target with you up front and is accountable for hitting it. Meet the people, then get your growth plan.",
+  title: "About Our Digital Agency in Addis Ababa",
+  description: "Meet the engineer-founded digital agency in Addis Ababa: over two years of marketing, web and branding work, with a target agreed before every campaign.",
   alternates: { canonical: "/about" },
 };
 
@@ -94,7 +94,7 @@ export default function About() {
           <div className="stack" style={{ flex: "7 1 520px", gap: 22 }}>
             <span className="pill"><Icon name="cog" size={16} /> About Amolex Digital Tech</span>
             <h1 className="h1">Founded by engineers. <span className="accent">Built to get you customers.</span></h1>
-            <p className="lead">For more than two years we&apos;ve brought an engineering mindset to marketing in Addis Ababa: every campaign is planned, measured and improved like a system, with a target agreed before we start.</p>
+            <p className="lead">For more than two years we&apos;ve brought an engineering mindset to digital marketing, web development and branding in Addis Ababa: every campaign is planned, measured and improved like a system, with a target agreed before we start.</p>
             <div className="row"><a href="#talk" className="btn btn-primary">Talk to the team <Icon name="arrow" size={18} /></a><Link href="/#builder" className="btn btn-outline">Set your target</Link></div>
           </div>
           <div className="card form-card" style={{ flex: "5 1 360px", padding: 0, overflow: "hidden" }}>

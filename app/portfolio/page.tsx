@@ -6,8 +6,8 @@ import { RequestCallForm } from "@/components/forms/RequestCallForm";
 import { clients, stats } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Real Results: 2.46M Views in 7 Days",
-  description: "See the numbers we delivered for Maryland International College, Birhan Ethiopia Clinic, Hibir Dental, Leadwell and more. Want results like these? Talk to us.",
+  title: "Marketing, Web & Branding Projects",
+  description: "Results from our marketing, web, video and branding projects for Maryland International College, Birhan Ethiopia Clinic, Hibir Dental and more.",
   alternates: { canonical: "/portfolio" },
 };
 
@@ -19,7 +19,7 @@ export default function Portfolio() {
           <div className="stack" style={{ flex: "7 1 520px", gap: 20 }}>
             <span className="pill"><span className="dot" /> Portfolio</span>
             <h1 className="h1">Real businesses. <span className="accent">Real numbers.</span></h1>
-            <p className="lead">Every project we take on ends with a result you can count. Here are the receipts.</p>
+            <p className="lead">Digital marketing, video, websites and branding for businesses in Addis Ababa. Every project ends with a result you can count. Here are the receipts.</p>
             <div className="row"><a href="#work" className="btn btn-primary">See the receipts <Icon name="arrow" size={18} /></a><a href="#talk" className="btn btn-outline">Get results like these</a></div>
           </div>
           <div style={{ flex: "5 1 380px", position: "relative", display: "grid", gridTemplateColumns: "repeat(2, minmax(0, 1fr))", gap: 14 }}>

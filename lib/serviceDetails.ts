@@ -26,7 +26,7 @@ export const serviceDetails: ServiceDetail[] = [
     slug: "digital-marketing",
     name: "Digital Marketing",
     icon: "megaphone",
-    title: "Digital Marketing Agency in Addis Ababa",
+    title: "Digital Marketing Services in Addis Ababa",
     description:
       "Social media, ads and video for businesses in Addis Ababa, with a view target agreed before we start and a plain-language report every month.",
     h1: "Digital marketing in Addis Ababa that brings real customers",

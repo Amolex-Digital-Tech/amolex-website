@@ -34,7 +34,7 @@ const jsonLd = {
   image: `${site.url}/logo.png`,
   areaServed: "Addis Ababa, Ethiopia",
   hasMap: site.mapsUrl,
-  sameAs: socials.map((x) => x.href).filter((h) => !h.includes("/p/")),
+  sameAs: socials.filter((x) => x.confirmed).map((x) => x.href),
   address: {
     "@type": "PostalAddress",
     streetAddress: "Amhara Bank HQ Building (ORDA Building), 15th Floor, Legehar",

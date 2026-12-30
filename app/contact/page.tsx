@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import { Icon, Tile } from "@/components/Icon";
 import { ContactWizard } from "@/components/forms/ContactWizard";
-import { site, tel } from "@/lib/site";
+import { googleReviewUrl, site, tel } from "@/lib/site";
 import { SocialLinks } from "@/components/Social";
 
 export const metadata: Metadata = {
@@ -46,6 +46,9 @@ export default function Contact() {
               {site.phones.slice(1).map((ph, i) => (<span key={ph}>{i > 0 && " · "}<a className="contact-link" href={tel(ph)} style={{ fontWeight: 700, color: "var(--ink)" }}>{ph}</a></span>))}
             </p>
             <div className="row" style={{ gap: 14 }}><span className="small" style={{ fontWeight: 700, color: "var(--ink)" }}>Follow us</span><SocialLinks /></div>
+            {googleReviewUrl && (
+              <a href={googleReviewUrl} target="_blank" rel="noopener noreferrer" className="small row contact-link" style={{ gap: 8, fontWeight: 700, color: "var(--ink)" }}><Icon name="star" size={16} /> Review us on Google</a>
+            )}
           </div>
           <div className="card form-card" style={{ flex: "1.1 1 460px", padding: 36, boxShadow: "0 1px 2px rgba(16,24,40,.04), 0 32px 64px -28px rgba(16,24,40,.28)" }}>
             <ContactWizard />

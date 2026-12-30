@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { site } from "@/lib/site";
+import { googleReviewUrl, site } from "@/lib/site";
 import { Icon } from "./Icon";
 import { SocialLinks } from "./Social";
 import { CallbackForm } from "./forms/CallbackForm";
@@ -38,6 +38,9 @@ export function Footer() {
               <a href={`mailto:${site.email}`} className="row" style={{ gap: 8, flexWrap: "nowrap", alignItems: "flex-start" }}><span style={{ display: "flex", flex: "none", marginTop: 3 }}><Icon name="mail" size={16} /></span><span>{site.email.split("@")[0]}@<wbr />{site.email.split("@")[1]}</span></a>
               <a href={site.mapsUrl} target="_blank" rel="noopener noreferrer" className="row" style={{ gap: 8, alignItems: "flex-start", flexWrap: "nowrap" }}><Icon name="pin" size={16} /> {site.addressShort}</a>
               <div style={{ marginTop: 8 }}><SocialLinks tone="dark" size={16} compact /></div>
+              {googleReviewUrl && (
+                <a href={googleReviewUrl} target="_blank" rel="noopener noreferrer" className="row" style={{ gap: 8 }}><Icon name="star" size={16} /> Review us on Google</a>
+              )}
             </div>
           </div>
         </div>

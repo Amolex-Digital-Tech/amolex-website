@@ -21,13 +21,17 @@ export const site = {
 export const tel = (phone: string) => `tel:${phone.replace(/[^\d+]/g, "")}`;
 
 // Social media pages. Change a link here and it updates everywhere on the site.
+// confirmed: true = an Amolex profile page, listed for Google in the "sameAs" data in app/layout.tsx.
 export const socials = [
-  { name: "Facebook", icon: "facebook", href: "https://www.facebook.com/profile.php?id=61564791870925" },
-  { name: "Instagram", icon: "instagram", href: "https://www.instagram.com/p/DVYtTOCDAux/" }, // TODO: replace with the profile link, e.g. https://www.instagram.com/<username>/
-  { name: "LinkedIn", icon: "linkedin", href: "https://www.linkedin.com/company/107979125/" },
-  { name: "TikTok", icon: "tiktok", href: "https://www.tiktok.com/@ghion_marketing" }, // TODO: confirm this is the right account
-  { name: "Telegram", icon: "telegram", href: "https://t.me/ghion_marketing" }, // TODO: confirm this is the right channel
+  { name: "Facebook", icon: "facebook", href: "https://www.facebook.com/profile.php?id=61564791870925", confirmed: true },
+  { name: "Instagram", icon: "instagram", href: "https://www.instagram.com/p/DVYtTOCDAux/", confirmed: false }, // TODO: replace with the profile link, e.g. https://www.instagram.com/<username>/
+  { name: "LinkedIn", icon: "linkedin", href: "https://www.linkedin.com/company/107979125/", confirmed: true },
+  { name: "TikTok", icon: "tiktok", href: "https://www.tiktok.com/@ghion_marketing", confirmed: false }, // TODO: confirm this is the right account
+  { name: "Telegram", icon: "telegram", href: "https://t.me/ghion_marketing", confirmed: false }, // TODO: confirm this is the right channel
 ] as const;
+
+// Google review link for the "Review us on Google" button. Leave empty to hide the button.
+export const googleReviewUrl = "";
 
 export const nav = [
   { href: "/", label: "Home" },

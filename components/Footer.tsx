@@ -24,10 +24,12 @@ export function Footer() {
             </div>
             <div className="stack" style={{ gap: 12 }}>
               <p className="footer-title">Services</p>
-              <Link href="/services">Digital marketing</Link>
-              <Link href="/services">Web development</Link>
-              <Link href="/services">Mobile apps</Link>
-              <Link href="/services">AI automation</Link>
+              <Link href="/services/digital-marketing">Digital marketing</Link>
+              <Link href="/services/web-development">Web development</Link>
+              <Link href="/services/mobile-apps">Mobile apps</Link>
+              <Link href="/services/branding">Branding</Link>
+              <Link href="/services/ecommerce">E-commerce</Link>
+              <Link href="/services/ai-automation">AI automation</Link>
               <Link href="/services#plans">Growth plans</Link>
             </div>
             <div className="stack" style={{ gap: 12 }}>

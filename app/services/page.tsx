@@ -39,7 +39,7 @@ export default function Services() {
             <span className="pill pill-white"><Icon name="star" size={14} /> Most popular</span>
             <h2 className="h2">Digital marketing that brings real customers</h2>
             <p style={{ fontSize: 18 }}>Social media, ads and video, with a view target agreed before we start.</p>
-            <Link href="/contact" className="btn btn-primary" style={{ alignSelf: "flex-start", marginTop: 8 }}>Ask about digital marketing <Icon name="arrow" size={18} /></Link>
+            <Link href="/services/digital-marketing" className="btn btn-primary" style={{ alignSelf: "flex-start", marginTop: 8 }}>Explore digital marketing <Icon name="arrow" size={18} /></Link>
           </div>
           <div className="stack" style={{ flex: "1 1 380px", padding: "clamp(32px, 5vw, 64px)", justifyContent: "center", gap: 8, backgroundColor: "#fff", backgroundImage: "radial-gradient(circle at 90% 10%, rgba(201,163,106,.22), transparent 45%), linear-gradient(160deg, #fff 40%, #f3f8f5 100%)", borderLeft: "1px solid var(--mint-line)" }}>
             <Image src="/logos/maryland.png" alt="Maryland International College" width={64} height={64} style={{ objectFit: "contain", background: "#fff", border: "1px solid var(--line)", borderRadius: 16, padding: 6 }} />
@@ -55,11 +55,11 @@ export default function Services() {
           <h2 className="h2" style={{ fontSize: 48 }}>More ways we help you grow</h2>
           <div className="grid" style={{ ["--min" as string]: "260px" }}>
             {services.map((s) => (
-              <Link key={s.key} href="/contact" className="card stack" style={{ padding: 26, gap: 12, textDecoration: "none" }}>
+              <Link key={s.key} href={s.slug ? `/services/${s.slug}` : "/contact"} className="card stack" style={{ padding: 26, gap: 12, textDecoration: "none" }}>
                 <Tile name={s.icon} />
                 <p style={{ fontWeight: 800, color: "var(--ink)", fontSize: 21, marginTop: 4 }}>{s.name}</p>
                 <p style={{ fontSize: 15 }}>{s.line}</p>
-                <span className="row" style={{ gap: 6, color: "var(--green)", fontWeight: 700, fontSize: 15, marginTop: "auto" }}>Ask about this <Icon name="arrow" size={16} /></span>
+                <span className="row" style={{ gap: 6, color: "var(--green)", fontWeight: 700, fontSize: 15, marginTop: "auto" }}>{s.slug ? "Learn more" : "Ask about this"} <Icon name="arrow" size={16} /></span>
               </Link>
             ))}
           </div>

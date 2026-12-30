@@ -101,15 +101,16 @@ export const projects: Project[] = [
   { cat: "branding", client: "DNA Techs", tag: "Branding", rows: [["Service", "Branding package"], ["Also", "Data partner"]], totalLabel: "Branding sprint", total: "15 days", logos: ["dna.png"] },
 ];
 
+// slug: the service has its own page at /services/<slug>; otherwise it links to /contact.
 export const services = [
-  { key: "web", icon: "globe", name: "Web Development", line: "A website that brings inquiries" },
-  { key: "app", icon: "phoneApp", name: "Mobile Apps", line: "Your business in their pocket" },
-  { key: "branding", icon: "star", name: "Branding", line: "Look like a business people trust" },
-  { key: "uiux", icon: "layout", name: "UI/UX Design", line: "Make it easy to use" },
-  { key: "ecom", icon: "cart", name: "E-Commerce", line: "Sell online, day and night" },
-  { key: "software", icon: "server", name: "Software & Systems", line: "Systems that run your operations" },
-  { key: "ai", icon: "cpu", name: "AI Automation", line: "Let machines do the repetitive work" },
-  { key: "mech", icon: "cog", name: "Mechanical Design", line: "Engineering design for products" },
+  { key: "web", slug: "web-development", icon: "globe", name: "Web Development", line: "A website that brings inquiries" },
+  { key: "app", slug: "mobile-apps", icon: "phoneApp", name: "Mobile Apps", line: "Your business in their pocket" },
+  { key: "branding", slug: "branding", icon: "star", name: "Branding", line: "Look like a business people trust" },
+  { key: "uiux", slug: undefined, icon: "layout", name: "UI/UX Design", line: "Make it easy to use" },
+  { key: "ecom", slug: "ecommerce", icon: "cart", name: "E-Commerce", line: "Sell online, day and night" },
+  { key: "software", slug: undefined, icon: "server", name: "Software & Systems", line: "Systems that run your operations" },
+  { key: "ai", slug: "ai-automation", icon: "cpu", name: "AI Automation", line: "Let machines do the repetitive work" },
+  { key: "mech", slug: undefined, icon: "cog", name: "Mechanical Design", line: "Engineering design for products" },
 ] as const;
 
 export const team = [

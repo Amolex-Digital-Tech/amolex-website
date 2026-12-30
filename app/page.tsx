@@ -6,6 +6,7 @@ import { LogoMarquee, Statement, StickyBar, Testimonials } from "@/components/Se
 import { ViewTargetBuilder } from "@/components/forms/ViewTargetBuilder";
 import { CountUp } from "@/components/CountUp";
 import { projects } from "@/lib/site";
+import { serviceHref } from "@/lib/serviceDetails";
 
 const homeServices = [
   { icon: "megaphone", name: "Digital Marketing", line: "Data-driven strategies that increase visibility, engagement and growth.", big: true },
@@ -92,11 +93,11 @@ export default function Home() {
           </div>
           <div className="bento" style={{ gap: 16 }}>
             {homeServices.map((s, i) => (
-              <Link key={s.name} href="/contact" className={`card stack${s.big ? " card-mint" : ""}`} style={{ gridColumn: `span ${s.big ? 6 : i < 3 ? 3 : 4}`, gridRow: s.big ? "span 2" : undefined, textDecoration: "none", padding: s.big ? 36 : 26, gap: 10 }}>
+              <Link key={s.name} href={serviceHref(s.name)} className={`card stack${s.big ? " card-mint" : ""}`} style={{ gridColumn: `span ${s.big ? 6 : i < 3 ? 3 : 4}`, gridRow: s.big ? "span 2" : undefined, textDecoration: "none", padding: s.big ? 36 : 26, gap: 10 }}>
                 <Tile name={s.icon} tone={s.big ? "white" : "green"} />
                 <span style={{ fontSize: s.big ? 40 : 21, fontWeight: 800, color: "var(--ink)", letterSpacing: "-.02em", lineHeight: 1.12, marginTop: s.big ? "auto" : 6 }}>{s.name}</span>
                 <span style={{ fontSize: s.big ? 16 : 15 }}>{s.line}</span>
-                <span className="row" style={{ gap: 6, color: "var(--green)", fontWeight: 700, fontSize: 15, marginTop: s.big ? 0 : "auto" }}>Get a quote <Icon name="arrow" size={16} /></span>
+                <span className="row" style={{ gap: 6, color: "var(--green)", fontWeight: 700, fontSize: 15, marginTop: s.big ? 0 : "auto" }}>Learn more <Icon name="arrow" size={16} /></span>
               </Link>
             ))}
           </div>
